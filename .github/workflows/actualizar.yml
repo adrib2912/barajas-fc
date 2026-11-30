@@ -59,5 +59,10 @@ jobs:
           git add data.json debug
           git diff --cached --quiet || git commit -m "Actualizar datos RFFM"
           # Por si mientras tanto se subieron otros cambios a la página
-          git pull --rebase -X theirs origin main || true
-          git push
+          # A veces GitHub rechaza el envío por un fallo suyo momentáneo: se reintenta hasta 4 veces
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main || true
+            git push && exit 0
+            echo "GitHub ha rechazado el envío (intento $i); reintento en $((i*15)) s"; sleep $((i*15))
+          done
+          exit 1
