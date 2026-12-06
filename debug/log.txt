@@ -1,25 +1,25 @@
-Modo rápido · semana del 2026-11-30 · ventana 2026-11-29 a 2027-01-10
+Modo rápido · semana del 2026-12-07 · ventana 2026-12-06 a 2027-01-17
 Grupos a leer: 21
 PRIMERA AFICIONADO Grupo 4: 34 jornadas, 3 partido(s) nuestros en la ventana
 PREFERENTE JUVENIL Grupo 3: 34 jornadas, 3 partido(s) nuestros en la ventana
 PRIMERA JUVENIL Grupo 7: 34 jornadas, 3 partido(s) nuestros en la ventana
-PRIMERA CADETE Grupo 6: 30 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA CADETE Grupo 19: 26 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA CADETE Grupo 18: 26 jornadas, 2 partido(s) nuestros en la ventana
-PREFERENTE INFANTIL Grupo 3: 30 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA INFANTIL  Grupo 21: 26 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA INFANTIL  Grupo 19: 26 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA INFANTIL  Grupo 18: 26 jornadas, 2 partido(s) nuestros en la ventana
-PRIMERA DIVISION AUTONOMICA ALEVIN F-7 GRUPO 2: 26 jornadas, 2 partido(s) nuestros en la ventana
-PRIMERA ALEVIN F-7 GRUPO 7: 26 jornadas, 2 partido(s) nuestros en la ventana
-SEGUNDA ALEVIN F-7 GRUPO 16- BARAJAS: 11 jornadas, 6 partido(s) nuestros en la ventana
-PRIMERA DIVISION AUTONOMICA BENJAMÍN F-7 Grupo 4- COLEGIO ALAMEDA DE OSUNA: 13 jornadas, 2 partido(s) nuestros en la ventana
-PRIMERA BENJAMÍN F-7 Grupo 13- PARACUELLOS (C. RUGBY): 11 jornadas, 4 partido(s) nuestros en la ventana
-PREBENJAMIN F7 INICIACION GRUPO 24- VALDEBEBAS: 11 jornadas, 2 partido(s) nuestros en la ventana
-PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 1 partido(s) nuestros en la ventana
-PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 2 partido(s) nuestros en la ventana
-PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 2 partido(s) nuestros en la ventana
-PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 1 partido(s) nuestros en la ventana
-PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 2 partido(s) nuestros en la ventana
-Actas leídas: 22
-data.json: 49 partidos (25 en casa) · 21/21 grupos leídos
+PRIMERA CADETE Grupo 6: 30 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA CADETE Grupo 19: 26 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA CADETE Grupo 18: 26 jornadas, 3 partido(s) nuestros en la ventana
+PREFERENTE INFANTIL Grupo 3: 30 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA INFANTIL  Grupo 21: 26 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA INFANTIL  Grupo 19: 26 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA INFANTIL  Grupo 18: 26 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA DIVISION AUTONOMICA ALEVIN F-7 GRUPO 2: 26 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA ALEVIN F-7 GRUPO 7: 26 jornadas, 3 partido(s) nuestros en la ventana
+SEGUNDA ALEVIN F-7 GRUPO 16- BARAJAS: 11 jornadas, 9 partido(s) nuestros en la ventana
+PRIMERA DIVISION AUTONOMICA BENJAMÍN F-7 Grupo 4- COLEGIO ALAMEDA DE OSUNA: 13 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA BENJAMÍN F-7 Grupo 13- PARACUELLOS (C. RUGBY): 11 jornadas, 6 partido(s) nuestros en la ventana
+PREBENJAMIN F7 INICIACION GRUPO 24- VALDEBEBAS: 11 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 2 partido(s) nuestros en la ventana
+PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 3 partido(s) nuestros en la ventana
+PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 2 partido(s) nuestros en la ventana
+PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
+Actas leídas: 47
+data.json: 70 partidos (38 en casa) · 21/21 grupos leídos
