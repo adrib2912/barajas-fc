@@ -1,6 +1,6 @@
 https://www.rffm.es/api/game-types?
-https://www.rffm.es/api/competitions?temporada=22&tipojuego=1
 https://www.rffm.es/api/seasons?
+https://www.rffm.es/api/competitions?temporada=22&tipojuego=1
 https://www.rffm.es/api/game-types
 https://www.rffm.es/api/competitions?temporada=22&tipojuego=2
 https://www.rffm.es/api/competitions?temporada=22&tipojuego=3
@@ -11,7 +11,6 @@ https://www.rffm.es/api/groups?competicion=26737718
 https://www.rffm.es/api/groups?competicion=26737724
 https://www.rffm.es/api/groups?competicion=26737751
 https://www.rffm.es/api/groups?competicion=26737768
-https://www.rffm.es/api/groups?competicion=26737819
 https://www.rffm.es/api/groups?competicion=26738324
 https://www.rffm.es/api/groups?competicion=26738066
 https://www.rffm.es/api/groups?competicion=26738141
