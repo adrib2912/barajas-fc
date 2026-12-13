@@ -23,15 +23,7 @@ Acta https://www.rffm.es/acta-partido/5726668?temporada=22&competicion=26797573&
 Acta https://www.rffm.es/acta-partido/5690250?temporada=22&competicion=26738071&grupo=26738074: acta vacía
 /acta-partido/5727368?temporada=22&competicion=26738057&grupo=26738060: 'game' vacío tras 3 intentos
 Acta https://www.rffm.es/acta-partido/5727368?temporada=22&competicion=26738057&grupo=26738060: acta vacía
-/acta-partido/5678108?temporada=22&competicion=26737943&grupo=26738011: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5678108?temporada=22&competicion=26737943&grupo=26738011: acta vacía
 /acta-partido/5602221?temporada=22&competicion=26737751&grupo=26737758: 'game' vacío tras 3 intentos
 Acta https://www.rffm.es/acta-partido/5602221?temporada=22&competicion=26737751&grupo=26737758: acta vacía
-/acta-partido/5649744?temporada=22&competicion=26738324&grupo=26738342: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5649744?temporada=22&competicion=26738324&grupo=26738342: acta vacía
-/acta-partido/5582585?temporada=22&competicion=26737718&grupo=26737721: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5582585?temporada=22&competicion=26737718&grupo=26737721: acta vacía
-/acta-partido/5613403?temporada=22&competicion=26737724&grupo=26737731: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5613403?temporada=22&competicion=26737724&grupo=26737731: acta vacía
-Actas leídas: 11
+Actas leídas: 13
 data.json: 70 partidos (38 en casa) · 17/17 grupos leídos
