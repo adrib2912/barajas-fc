@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T23:13:53.308Z",
+ "actualizado": "2026-12-13T23:19:13.154Z",
  "lunes": "2026-12-14",
  "equipos": [
   {
@@ -1307,13 +1307,13 @@
    "grupo": "GRUPO 24- VALDEBEBAS",
    "equipo": "C.D. BARAJAS 'A'",
    "rival": "A.D. ESPERANZA 'B'",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010880112_ESPERANZA.jpg?nova=1",
    "local": false,
    "jornada": 10,
    "fJornada": "2027-01-22",
-   "fecha": null,
-   "hora": null,
-   "campo": null,
+   "fecha": "2027-01-22",
+   "hora": "19:15",
+   "campo": "CIUDAD REAL MADRID 8 (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1358,6 +1358,26 @@
    "jugado": false
   },
   {
+   "id": "https://www.rffm.es/acta-partido/5690270?temporada=22&competicion=26738071&grupo=26738074",
+   "gk": "26738071-26738074",
+   "cat": "Alevín",
+   "fem": false,
+   "f7": true,
+   "comp": "SEGUNDA ALEVIN F-7",
+   "grupo": "GRUPO 16- BARAJAS",
+   "equipo": "C.D. BARAJAS 'D'",
+   "rival": "C.D.E. FEC 'C'",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011559088_Escudo_rfm.jpg?nova=1",
+   "local": false,
+   "jornada": 10,
+   "fJornada": "2027-01-23",
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
    "id": "https://www.rffm.es/acta-partido/5690271?temporada=22&competicion=26738071&grupo=26738074",
    "gk": "26738071-26738074",
    "cat": "Alevín",
@@ -1378,6 +1398,26 @@
    "jugado": false
   },
   {
+   "id": "https://www.rffm.es/acta-partido/5604635?temporada=22&competicion=26738158&grupo=26738163",
+   "gk": "26738158-26738163",
+   "cat": "Benjamín",
+   "fem": false,
+   "f7": true,
+   "comp": "PRIMERA DIVISION AUTONOMICA BENJAMÍN F-7",
+   "grupo": "Grupo 4- COLEGIO ALAMEDA DE OSUNA",
+   "equipo": "C.D. BARAJAS 'A'",
+   "rival": "A.D. SPORTING HORTALEZA 'B'",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010867808_content_sphortalezajuvpruebas1617pequees.jpg?nova=1",
+   "local": false,
+   "jornada": 11,
+   "fJornada": "2027-01-23",
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "campo": "COLEGIO ALAMEDA DE OSUNA (HA)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
    "id": "https://www.rffm.es/acta-partido/5703124?temporada=22&competicion=26737943&grupo=26738011",
    "gk": "26737943-26738011",
    "cat": "Benjamín",
@@ -1394,6 +1434,26 @@
    "fecha": "2027-01-23",
    "hora": "11:00",
    "campo": "PARACUELLOS (CIUDAD DEL RUGBY)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
+   "id": "https://www.rffm.es/acta-partido/5727385?temporada=22&competicion=26738057&grupo=26738060",
+   "gk": "26738057-26738060",
+   "cat": "Alevín",
+   "fem": true,
+   "f7": true,
+   "comp": "PRIMERA FEMENINO ALEVIN F-7",
+   "grupo": "Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS",
+   "equipo": "C.D. BARAJAS",
+   "rival": "C.D. SPARTAC DE MANOTERAS",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000094027_ESCUDO.jpg?nova=1",
+   "local": true,
+   "jornada": 10,
+   "fJornada": "2027-01-23",
+   "fecha": "2027-01-23",
+   "hora": "13:45",
+   "campo": "SPARTAC MANOTERAS (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1427,13 +1487,13 @@
    "grupo": "Grupo 6",
    "equipo": "C.D. BARAJAS 'A'",
    "rival": "A.D. TORREJON C.F. 'E'",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
    "local": true,
    "jornada": 14,
    "fJornada": "2027-01-23",
-   "fecha": null,
+   "fecha": "2027-01-23",
    "hora": null,
-   "campo": null,
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
    "oficial": false,
    "jugado": false
   },
@@ -1467,13 +1527,13 @@
    "grupo": "Grupo 19",
    "equipo": "C.D. BARAJAS 'C'",
    "rival": "CLUB ESCUELA DE FUTBOL CONCEPCION 'D'",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010995681_escudo_conce.jpg?nova=1",
    "local": false,
    "jornada": 12,
    "fJornada": "2027-01-23",
-   "fecha": null,
+   "fecha": "2027-01-23",
    "hora": null,
-   "campo": null,
+   "campo": "C.D.M. LA CONCEPCIÓN (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1487,13 +1547,13 @@
    "grupo": "Grupo 18",
    "equipo": "C.D. BARAJAS 'D'",
    "rival": "A.D. TORREJON C.F. 'E'",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
    "local": false,
    "jornada": 12,
    "fJornada": "2027-01-23",
-   "fecha": null,
+   "fecha": "2027-01-23",
    "hora": null,
-   "campo": null,
+   "campo": "TORREJÓN DE ARDOZ - EST. MPAL. LAS VEREDILLAS (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1514,46 +1574,6 @@
    "fecha": "2027-01-23",
    "hora": null,
    "campo": "VELILLA DE SAN ANTONIO - PVO. MUNICIPAL (HA)",
-   "oficial": false,
-   "jugado": false
-  },
-  {
-   "id": "https://www.rffm.es/acta-partido/5690270?temporada=22&competicion=26738071&grupo=26738074",
-   "gk": "26738071-26738074",
-   "cat": "Alevín",
-   "fem": false,
-   "f7": true,
-   "comp": "SEGUNDA ALEVIN F-7",
-   "grupo": "GRUPO 16- BARAJAS",
-   "equipo": "C.D. BARAJAS 'D'",
-   "rival": "C.D.E. FEC 'C'",
-   "escRival": null,
-   "local": false,
-   "jornada": 10,
-   "fJornada": "2027-01-23",
-   "fecha": null,
-   "hora": null,
-   "campo": null,
-   "oficial": false,
-   "jugado": false
-  },
-  {
-   "id": "https://www.rffm.es/acta-partido/5604635?temporada=22&competicion=26738158&grupo=26738163",
-   "gk": "26738158-26738163",
-   "cat": "Benjamín",
-   "fem": false,
-   "f7": true,
-   "comp": "PRIMERA DIVISION AUTONOMICA BENJAMÍN F-7",
-   "grupo": "Grupo 4- COLEGIO ALAMEDA DE OSUNA",
-   "equipo": "C.D. BARAJAS 'A'",
-   "rival": "A.D. SPORTING HORTALEZA 'B'",
-   "escRival": null,
-   "local": false,
-   "jornada": 11,
-   "fJornada": "2027-01-23",
-   "fecha": null,
-   "hora": null,
-   "campo": null,
    "oficial": false,
    "jugado": false
   },
@@ -1591,33 +1611,13 @@
    "grupo": "Grupo 4",
    "equipo": "C.D. BARAJAS",
    "rival": "C.D. SPARTAC DE MANOTERAS",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000094027_ESCUDO.jpg?nova=1",
    "local": false,
    "jornada": 12,
    "fJornada": "2027-01-23",
-   "fecha": null,
+   "fecha": "2027-01-23",
    "hora": null,
-   "campo": null,
-   "oficial": false,
-   "jugado": false
-  },
-  {
-   "id": "https://www.rffm.es/acta-partido/5727385?temporada=22&competicion=26738057&grupo=26738060",
-   "gk": "26738057-26738060",
-   "cat": "Alevín",
-   "fem": true,
-   "f7": true,
-   "comp": "PRIMERA FEMENINO ALEVIN F-7",
-   "grupo": "Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS",
-   "equipo": "C.D. BARAJAS",
-   "rival": "C.D. SPARTAC DE MANOTERAS",
-   "escRival": null,
-   "local": true,
-   "jornada": 10,
-   "fJornada": "2027-01-23",
-   "fecha": null,
-   "hora": null,
-   "campo": null,
+   "campo": "SPARTAC MANOTERAS (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1691,13 +1691,13 @@
    "grupo": "Grupo 7",
    "equipo": "C.D. BARAJAS 'B'",
    "rival": "CLUB SAN JOSE DEL PARQUE 'B'",
-   "escRival": null,
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png",
    "local": true,
    "jornada": 16,
    "fJornada": "2027-01-24",
-   "fecha": null,
+   "fecha": "2027-01-24",
    "hora": null,
-   "campo": null,
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
    "oficial": false,
    "jugado": false
   }
@@ -2107,7 +2107,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014257882_henares.jpg",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203175446
+   "t": 1797203917945
   },
   "https://www.rffm.es/acta-partido/5613395?temporada=22&competicion=26737724&grupo=26737731": {
    "fecha": "2026-12-19",
@@ -2187,7 +2187,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012101957_Nuevo_escudo_Los_Santos_C.F.__2_.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797202235901
+   "t": 1797203920087
   },
   "https://www.rffm.es/acta-partido/5653244?temporada=22&competicion=26737768&grupo=26737787": {
    "fecha": "2027-01-16",
@@ -2207,7 +2207,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011604663_ESCUDO_2023_PTSI_RFMF.jpg?nova=1",
    "of": false,
-   "t": 1797203211720
+   "t": 1797203922216
   },
   "https://www.rffm.es/acta-partido/5605964?temporada=22&competicion=26737819&grupo=26737822": {
    "fecha": "2027-01-16",
@@ -2227,7 +2227,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000083591_4879_CD_MORALEJA_CF.JPG?nova=1",
    "of": false,
-   "t": 1797203219764
+   "t": 1797203923340
   },
   "https://www.rffm.es/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343": {
    "fecha": "2027-01-16",
@@ -2237,7 +2237,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011716185_AulaCF_6Mayo.png",
    "of": false,
-   "t": 1797203225604
+   "t": 1797203924206
   },
   "https://www.rffm.es/acta-partido/5649744?temporada=22&competicion=26738324&grupo=26738342": {
    "fecha": "2027-01-16",
@@ -2247,7 +2247,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011035718_00100_1000035118_escudo_bueno_alameda.jpg?nova=1",
    "of": false,
-   "t": 1797203229763
+   "t": 1797203924929
   },
   "https://www.rffm.es/acta-partido/5596078?temporada=22&competicion=26738066&grupo=26738068": {
    "fecha": "2027-01-16",
@@ -2257,7 +2257,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000103781_escudo_rsda_nuevo.jpg?nova=1",
    "of": false,
-   "t": 1797203234536
+   "t": 1797203925682
   },
   "https://www.rffm.es/acta-partido/5618351?temporada=22&competicion=26738141&grupo=26738156": {
    "fecha": "2027-01-16",
@@ -2267,7 +2267,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011038704_LOGO_PEQUEN_O__JS.jpg?nova=1",
    "of": false,
-   "t": 1797203238544
+   "t": 1797203926591
   },
   "https://www.rffm.es/acta-partido/5690264?temporada=22&competicion=26738071&grupo=26738074": {
    "fecha": "2027-01-16",
@@ -2337,7 +2337,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011108074_olivo.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203241098
+   "t": 1797203927180
   },
   "https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883": {
    "fecha": "2027-01-16",
@@ -2367,7 +2367,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010954009_escudo_pequeno_valdebebas.jpg?nova=1",
    "of": false,
-   "t": 1797203244784
+   "t": 1797203928008
   },
   "https://www.rffm.es/acta-partido/5727379?temporada=22&competicion=26738057&grupo=26738060": {
    "fecha": "2027-01-16",
@@ -2387,7 +2387,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011775440_Escudo_Villalbilla_nuevo_vectorized.png?nova=1",
    "of": false,
-   "t": 1797203249159
+   "t": 1797203928635
   },
   "https://www.rffm.es/acta-partido/5582585?temporada=22&competicion=26737718&grupo=26737721": {
    "fecha": "2027-01-17",
@@ -2397,7 +2397,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011715402_logo_M__xico_FC_rN.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203252394
+   "t": 1797203929673
   },
   "https://www.rffm.es/acta-partido/5613403?temporada=22&competicion=26737724&grupo=26737731": {
    "fecha": "2027-01-17",
@@ -2407,7 +2407,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258092_ESC_C.D.E._POLIGONO_H_SAN_BLAS.png",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203256646
+   "t": 1797203930433
   },
   "https://www.rffm.es/acta-partido/5661260?temporada=22&competicion=26737768&grupo=26737786": {
    "fecha": "2027-01-23",
@@ -2417,7 +2417,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012187001_1016_C.D._San_Fernando_2026_2027_Federacion.png",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203321561
+   "t": 1797203935019
   },
   "https://www.rffm.es/acta-partido/5668364?temporada=22&competicion=26738324&grupo=26738345": {
    "fecha": "2027-01-23",
@@ -2437,7 +2437,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203392051
+   "t": 1797203936921
   },
   "https://www.rffm.es/acta-partido/5618359?temporada=22&competicion=26738141&grupo=26738156": {
    "fecha": "2027-01-24",
@@ -2497,7 +2497,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012176192_Escudo_CD_Algete.png?nova=1",
    "of": false,
-   "t": 1797203500673
+   "t": 1797203942139
   },
   "https://www.rffm.es/acta-partido/5587423?temporada=22&competicion=26737706&grupo=26737710": {
    "fecha": "2027-01-24",
@@ -2507,7 +2507,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011719248_Clipped_image_20240515_211644.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797203594584
+   "t": 1797203949121
   },
   "https://www.rffm.es/acta-partido/5582594?temporada=22&competicion=26737718&grupo=26737721": {
    "fecha": "2027-01-24",
@@ -2517,7 +2517,97 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000080565_Escudo.jpg?nova=1",
    "of": false,
-   "t": 1797203599654
+   "t": 1797203951193
+  },
+  "https://www.rffm.es/acta-partido/5716235?temporada=22&competicion=26797573&grupo=28150806": {
+   "fecha": "2027-01-22",
+   "hora": "19:15",
+   "campo": "CIUDAD REAL MADRID 8 (HA)",
+   "casa": "A.D. ESPERANZA 'B'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010880112_ESPERANZA.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203932864
+  },
+  "https://www.rffm.es/acta-partido/5602229?temporada=22&competicion=26737751&grupo=26737758": {
+   "fecha": "2027-01-23",
+   "hora": null,
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
+   "casa": "C.D. BARAJAS 'A'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
+   "of": false,
+   "t": 1797203934026
+  },
+  "https://www.rffm.es/acta-partido/5665195?temporada=22&competicion=26738324&grupo=26738343": {
+   "fecha": "2027-01-23",
+   "hora": null,
+   "campo": "C.D.M. LA CONCEPCIÓN (HA)",
+   "casa": "CLUB ESCUELA DE FUTBOL CONCEPCION 'D'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010995681_escudo_conce.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203935679
+  },
+  "https://www.rffm.es/acta-partido/5649752?temporada=22&competicion=26738324&grupo=26738342": {
+   "fecha": "2027-01-23",
+   "hora": null,
+   "campo": "TORREJÓN DE ARDOZ - EST. MPAL. LAS VEREDILLAS (HA)",
+   "casa": "A.D. TORREJON C.F. 'E'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203936378
+  },
+  "https://www.rffm.es/acta-partido/5690270?temporada=22&competicion=26738071&grupo=26738074": {
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
+   "casa": "C.D.E. FEC 'C'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011559088_Escudo_rfm.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203938173
+  },
+  "https://www.rffm.es/acta-partido/5604635?temporada=22&competicion=26738158&grupo=26738163": {
+   "fecha": "2027-01-23",
+   "hora": "11:00",
+   "campo": "COLEGIO ALAMEDA DE OSUNA (HA)",
+   "casa": "A.D. SPORTING HORTALEZA 'B'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010867808_content_sphortalezajuvpruebas1617pequees.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203939629
+  },
+  "https://www.rffm.es/acta-partido/5725499?temporada=22&competicion=26737899&grupo=26750861": {
+   "fecha": "2027-01-23",
+   "hora": null,
+   "campo": "SPARTAC MANOTERAS (HA)",
+   "casa": "C.D. SPARTAC DE MANOTERAS",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000094027_ESCUDO.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "of": false,
+   "t": 1797203945707
+  },
+  "https://www.rffm.es/acta-partido/5727385?temporada=22&competicion=26738057&grupo=26738060": {
+   "fecha": "2027-01-23",
+   "hora": "13:45",
+   "campo": "SPARTAC MANOTERAS (HA)",
+   "casa": "C.D. BARAJAS",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000094027_ESCUDO.jpg?nova=1",
+   "of": false,
+   "t": 1797203947865
+  },
+  "https://www.rffm.es/acta-partido/5613412?temporada=22&competicion=26737724&grupo=26737731": {
+   "fecha": "2027-01-24",
+   "hora": null,
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
+   "casa": "C.D. BARAJAS 'B'",
+   "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
+   "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014349975_escudo_nuevo_del_club.png",
+   "of": false,
+   "t": 1797203953151
   }
  }
 }
