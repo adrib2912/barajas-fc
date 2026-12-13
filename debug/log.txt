@@ -50,7 +50,7 @@ PREBENJAMIN F7 INICIACION GRUPO 24- VALDEBEBAS: 11 jornadas, 3 partido(s) nuestr
 PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 2 partido(s) nuestros en la ventana
 PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 2 partido(s) nuestros en la ventana
 PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-/acta-partido/5587413?temporada=22&competicion=26737706&grupo=26737710: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5587413?temporada=22&competicion=26737706&grupo=26737710: acta vacía
-Actas leídas: 34
-data.json: 70 partidos (38 en casa) · 17/17 grupos leídos
+/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+Actas leídas: 17
+data.json: 70 partidos (38 en casa) · 13/13 grupos leídos
