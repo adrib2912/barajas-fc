@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T13:54:43.200Z",
+ "actualizado": "2026-12-13T14:15:01.075Z",
  "lunes": "2026-12-07",
  "equipos": [
   {
@@ -546,10 +546,16 @@
    "jornada": 9,
    "fJornada": "2026-12-12",
    "fecha": "2026-12-13",
-   "hora": "10:00",
+   "hora": "10:04",
    "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
    "oficial": true,
-   "jugado": false
+   "jugado": false,
+   "cambios": [
+    {
+     "antes": "2026-12-13 10:00",
+     "ahora": "2026-12-13 10:04"
+    }
+   ]
   },
   {
    "id": "https://www.rffm.es/acta-partido/5602206?temporada=22&competicion=26737751&grupo=26737758",
@@ -1845,13 +1851,19 @@
   },
   "https://www.rffm.es/acta-partido/5681611?temporada=22&competicion=26737881&grupo=26737883": {
    "fecha": "2026-12-13",
-   "hora": "10:00",
+   "hora": "10:04",
    "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
    "casa": "C.D. BARAJAS",
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000055987_Escudo_UD3C_2012.jpg?nova=1",
    "of": true,
-   "t": 1797158814557
+   "t": 1797171045906,
+   "cambios": [
+    {
+     "antes": "2026-12-13 10:00",
+     "ahora": "2026-12-13 10:04"
+    }
+   ]
   },
   "https://www.rffm.es/acta-partido/5703417?temporada=22&competicion=26737890&grupo=26737893": {
    "fecha": "2026-12-12",
@@ -1871,7 +1883,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012062438_Logotipo_AD_La_Cabrera.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": true,
-   "t": 1797159944748
+   "t": 1797171108790
   },
   "https://www.rffm.es/acta-partido/5587394?temporada=22&competicion=26737706&grupo=26737710": {
    "fecha": "2026-12-13",
@@ -1911,7 +1923,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010954009_escudo_pequeno_valdebebas.jpg?nova=1",
    "of": false,
-   "t": 1797159948060
+   "t": 1797171118201
   },
   "https://www.rffm.es/acta-partido/5602214?temporada=22&competicion=26737751&grupo=26737758": {
    "fecha": "2026-12-19",
@@ -1921,7 +1933,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014257882_henares.jpg",
    "of": false,
-   "t": 1797167964510
+   "t": 1797171125271
   },
   "https://www.rffm.es/acta-partido/5653238?temporada=22&competicion=26737768&grupo=26737787": {
    "fecha": "2026-12-19",
@@ -1951,7 +1963,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011114778_325CEB7E_6B15_4AEF_B6B5_C818521FA4A3.jpeg?nova=1",
    "of": false,
-   "t": 1797169884662
+   "t": 1797171132119
   },
   "https://www.rffm.es/acta-partido/5665180?temporada=22&competicion=26738324&grupo=26738343": {
    "fecha": "2026-12-19",
@@ -2031,7 +2043,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010962467_ESCUDO.png?nova=1",
    "of": false,
-   "t": 1797169892384
+   "t": 1797171141443
   },
   "https://www.rffm.es/acta-partido/5681619?temporada=22&competicion=26737881&grupo=26737883": {
    "fecha": "2026-12-19",
@@ -2051,7 +2063,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000049097_ESCUDO%20atletico%20la%20garena.jpg?nova=1",
    "of": false,
-   "t": 1797169899975
+   "t": 1797171153780
   },
   "https://www.rffm.es/acta-partido/5725484?temporada=22&competicion=26737899&grupo=26750861": {
    "fecha": "2026-12-19",
@@ -2081,7 +2093,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014257882_henares.jpg",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797169906671
+   "t": 1797171162539
   },
   "https://www.rffm.es/acta-partido/5613395?temporada=22&competicion=26737724&grupo=26737731": {
    "fecha": "2026-12-20",
@@ -2141,7 +2153,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014257882_henares.jpg",
    "of": false,
-   "t": 1797169911973
+   "t": 1797171174798
   },
   "https://www.rffm.es/acta-partido/5716229?temporada=22&competicion=26797573&grupo=28150806": {
    "fecha": "2027-01-15",
@@ -2161,7 +2173,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012101957_Nuevo_escudo_Los_Santos_C.F.__2_.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797169917577
+   "t": 1797171182373
   },
   "https://www.rffm.es/acta-partido/5653244?temporada=22&competicion=26737768&grupo=26737787": {
    "fecha": "2027-01-16",
@@ -2201,7 +2213,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000083591_4879_CD_MORALEJA_CF.JPG?nova=1",
    "of": false,
-   "t": 1797169925252
+   "t": 1797171190365
   },
   "https://www.rffm.es/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343": {
    "fecha": "2027-01-16",
@@ -2311,7 +2323,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011108074_olivo.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797169934684
+   "t": 1797171197768
   },
   "https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883": {
    "fecha": "2027-01-16",
@@ -2341,7 +2353,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010954009_escudo_pequeno_valdebebas.jpg?nova=1",
    "of": false,
-   "t": 1797170039263
+   "t": 1797171287366
   },
   "https://www.rffm.es/acta-partido/5727379?temporada=22&competicion=26738057&grupo=26738060": {
    "fecha": "2027-01-16",
@@ -2361,7 +2373,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011775440_Escudo_Villalbilla_nuevo_vectorized.png?nova=1",
    "of": false,
-   "t": 1797170046649
+   "t": 1797171293900
   },
   "https://www.rffm.es/acta-partido/5582585?temporada=22&competicion=26737718&grupo=26737721": {
    "fecha": "2027-01-17",
@@ -2371,7 +2383,7 @@
    "escL": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011715402_logo_M__xico_FC_rN.png?nova=1",
    "escV": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000042740_ESCUDO%20BARAJAS.jpg?nova=1",
    "of": false,
-   "t": 1797168955015
+   "t": 1797171301073
   },
   "https://www.rffm.es/acta-partido/5613403?temporada=22&competicion=26737724&grupo=26737731": {
    "fecha": "2027-01-17",
