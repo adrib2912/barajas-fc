@@ -20,7 +20,21 @@ PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 3 partido(s) nuestros en la ve
 PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 3 partido(s) nuestros en la ventana
 PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en la ventana
 PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-/acta-partido/5605965?temporada=22&competicion=26737819&grupo=26737822: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5605965?temporada=22&competicion=26737819&grupo=26737822: acta vacía
-Actas leídas: 28
+/acta-partido/5602221?temporada=22&competicion=26737751&grupo=26737758: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5602221?temporada=22&competicion=26737751&grupo=26737758: acta vacía
+/acta-partido/5605964?temporada=22&competicion=26737819&grupo=26737822: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5605964?temporada=22&competicion=26737819&grupo=26737822: acta vacía
+/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343: acta vacía
+/acta-partido/5618351?temporada=22&competicion=26738141&grupo=26738156: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5618351?temporada=22&competicion=26738141&grupo=26738156: acta vacía
+/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+/acta-partido/5653251?temporada=22&competicion=26737768&grupo=26737787: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5653251?temporada=22&competicion=26737768&grupo=26737787: acta vacía
+/acta-partido/5665195?temporada=22&competicion=26738324&grupo=26738343: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5665195?temporada=22&competicion=26738324&grupo=26738343: acta vacía
+/acta-partido/5697497?temporada=22&competicion=26738230&grupo=26738231: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5697497?temporada=22&competicion=26738230&grupo=26738231: acta vacía
+Actas leídas: 24
 data.json: 74 partidos (35 en casa) · 20/20 grupos leídos
