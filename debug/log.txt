@@ -23,9 +23,5 @@ PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en 
 PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
 /acta-partido/5596078?temporada=22&competicion=26738066&grupo=26738068: 'game' vacío tras 3 intentos
 Acta https://www.rffm.es/acta-partido/5596078?temporada=22&competicion=26738066&grupo=26738068: acta vacía
-/acta-partido/5703428?temporada=22&competicion=26737890&grupo=26737893: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5703428?temporada=22&competicion=26737890&grupo=26737893: acta vacía
-/acta-partido/5653257?temporada=22&competicion=26737768&grupo=26737787: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5653257?temporada=22&competicion=26737768&grupo=26737787: acta vacía
-Actas leídas: 43
+Actas leídas: 45
 data.json: 75 partidos (41 en casa) · 21/21 grupos leídos
