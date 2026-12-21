@@ -21,11 +21,15 @@ PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 3 partido(s) nuestros en la venta
 PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 3 partido(s) nuestros en la ventana
 PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en la ventana
 PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-/acta-partido/5653244?temporada=22&competicion=26737768&grupo=26737787: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5653244?temporada=22&competicion=26737768&grupo=26737787: acta vacía
-/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5665187?temporada=22&competicion=26738324&grupo=26738343: acta vacía
-/acta-partido/5653257?temporada=22&competicion=26737768&grupo=26737787: 'game' vacío tras 3 intentos
-Acta https://www.rffm.es/acta-partido/5653257?temporada=22&competicion=26737768&grupo=26737787: acta vacía
-Actas leídas: 43
+/acta-partido/5703439?temporada=22&competicion=26737890&grupo=26737893: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5703439?temporada=22&competicion=26737890&grupo=26737893: acta vacía
+/acta-partido/5725506?temporada=22&competicion=26737899&grupo=26750861: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5725506?temporada=22&competicion=26737899&grupo=26750861: acta vacía
+/acta-partido/5587432?temporada=22&competicion=26737706&grupo=26737710: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5587432?temporada=22&competicion=26737706&grupo=26737710: acta vacía
+/acta-partido/5582602?temporada=22&competicion=26737718&grupo=26737721: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5582602?temporada=22&competicion=26737718&grupo=26737721: acta vacía
+/acta-partido/5613420?temporada=22&competicion=26737724&grupo=26737731: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5613420?temporada=22&competicion=26737724&grupo=26737731: acta vacía
+Actas leídas: 41
 data.json: 75 partidos (41 en casa) · 21/21 grupos leídos
