@@ -11,6 +11,8 @@ Servicios médicos
 CALENDARIO
 CompeticionesCompeticiones oficialesCalendario
 Avisos de interés
+Resolución provisional de ayudas para gastos de arbitraje - Temporada 2026-2027
+//
 Nota informativa - Cuotas Mutualidad - Temporadas 2026-2027 y 2027-2028
 //
 Prebenjamines - Nuevo modelo de competición - Temporada 2026-2027
@@ -28,6 +30,8 @@ Nota Informativa RFFM - Protocolo de comunicación previa ante la Comunidad de M
 Manual de gestión de alineaciones - Actas RFFM - Temporada 2026-2027
 //
 Manual para clubes para la presentación de alegaciones y recursos a través de la Intranet RFFM - Temporada 2026-2027
+//
+Resolución provisional de ayudas para gastos de arbitraje - Temporada 2026-2027
 //
 Nota informativa - Cuotas Mutualidad - Temporadas 2026-2027 y 2027-2028
 //
@@ -53,11 +57,11 @@ COMPETICIONES LOCALES
 TEMPORADA *
 2026-2027
 TIPO DE JUEGO *
-​
+Futbol-7
 COMPETICIÓN *
 PREFERENTE FEMENINO INFANTIL F-7
 GRUPO *
-​
+Grupo 4
 BUSCAR
 
 
