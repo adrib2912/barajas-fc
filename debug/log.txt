@@ -1,12 +1,12 @@
 Modo rápido · semana del 2026-12-28 · ventana 2026-12-27 a 2027-02-07
 Grupos a leer: 8
-Calendario SEGUNDA ALEVIN F-7: page.waitForFunction: Timeout 45000ms exceeded.
+Calendario SEGUNDA ALEVIN F-7: page.goto: Timeout 90000ms exceeded.
 Calendario PRIMERA BENJAMÍN F-7: page.goto: Timeout 90000ms exceeded.
 Calendario PREBENJAMIN F7 INICIACION: page.goto: Timeout 90000ms exceeded.
-Calendario PRIMERA FEMENINO SENIOR F-7: page.goto: Navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26738230&grupo=26738231" is interrupted by another navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26797573&grupo=28150806"
-Calendario PRIMERA FEMENINO JUVENIL: page.goto: Navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26737881&grupo=26737883" is interrupted by another navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26738230&grupo=26738231"
-Calendario PRIMERA FEMENINO CADETE: page.goto: Navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26737890&grupo=26737893" is interrupted by another navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26737881&grupo=26737883"
-Calendario PREFERENTE FEMENINO INFANTIL F-7: page.goto: Navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26737899&grupo=26750861" is interrupted by another navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=1&competicion=26737890&grupo=26737893"
-Calendario PRIMERA FEMENINO ALEVIN F-7: page.goto: Navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26738057&grupo=26738060" is interrupted by another navigation to "https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26737899&grupo=26750861"
+Calendario PRIMERA FEMENINO SENIOR F-7: page.goto: Timeout 90000ms exceeded.
+Calendario PRIMERA FEMENINO JUVENIL: page.waitForFunction: Timeout 45000ms exceeded.
+Calendario PRIMERA FEMENINO CADETE: page.waitForFunction: Timeout 45000ms exceeded.
+Calendario PREFERENTE FEMENINO INFANTIL F-7: page.goto: Timeout 90000ms exceeded.
+Calendario PRIMERA FEMENINO ALEVIN F-7: page.goto: Timeout 90000ms exceeded.
 Actas leídas: 0
 Solo se han leído 0 de 8 grupos; no toco data.json.
