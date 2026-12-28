@@ -43,6 +43,7 @@ Competiciones de la temporada: 126
 Competiciones conocidas: 126
 Grupos a leer: 8
 SEGUNDA ALEVIN F-7 GRUPO 16- BARAJAS: 11 jornadas, 9 partido(s) nuestros en la ventana
+PRIMERA DIVISION AUTONOMICA BENJAMÍN F-7 Grupo 4- COLEGIO ALAMEDA DE OSUNA: 13 jornadas, 4 partido(s) nuestros en la ventana
 PRIMERA BENJAMÍN F-7 Grupo 13- PARACUELLOS (C. RUGBY): 11 jornadas, 6 partido(s) nuestros en la ventana
 PREBENJAMIN F7 INICIACION GRUPO 24- VALDEBEBAS: 11 jornadas, 3 partido(s) nuestros en la ventana
 PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 4 partido(s) nuestros en la ventana
@@ -50,5 +51,5 @@ PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 4 partido(s) nuestros en la venta
 PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 4 partido(s) nuestros en la ventana
 PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en la ventana
 PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-Actas leídas: 15
-data.json: 86 partidos (46 en casa) · 8/8 grupos leídos
+Actas leídas: 34
+data.json: 86 partidos (46 en casa) · 14/14 grupos leídos
