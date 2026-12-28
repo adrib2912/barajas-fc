@@ -2,11 +2,26 @@ Modo rápido · semana del 2026-12-28 · ventana 2026-12-27 a 2027-02-07
 Grupos a leer: 8
 SEGUNDA ALEVIN F-7 GRUPO 16- BARAJAS: 11 jornadas, 9 partido(s) nuestros en la ventana
 PRIMERA BENJAMÍN F-7 Grupo 13- PARACUELLOS (C. RUGBY): 11 jornadas, 6 partido(s) nuestros en la ventana
-PREBENJAMIN F7 INICIACION GRUPO 24- VALDEBEBAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 4 partido(s) nuestros en la ventana
+Calendario PREBENJAMIN F7 INICIACION: page.waitForFunction: Timeout 45000ms exceeded.
+Calendario PRIMERA FEMENINO SENIOR F-7: page.goto: Timeout 90000ms exceeded.
 PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 4 partido(s) nuestros en la ventana
 PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 4 partido(s) nuestros en la ventana
-PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en la ventana
-PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
-Actas leídas: 15
-data.json: 86 partidos (46 en casa) · 8/8 grupos leídos
+Calendario PREFERENTE FEMENINO INFANTIL F-7: page.goto: Timeout 90000ms exceeded.
+Calendario PRIMERA FEMENINO ALEVIN F-7: page.goto: Timeout 90000ms exceeded.
+/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+/acta-partido/5703428?temporada=22&competicion=26737890&grupo=26737893: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5703428?temporada=22&competicion=26737890&grupo=26737893: acta vacía
+/acta-partido/5681634?temporada=22&competicion=26737881&grupo=26737883: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5681634?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+/acta-partido/5703434?temporada=22&competicion=26737890&grupo=26737893: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5703434?temporada=22&competicion=26737890&grupo=26737893: acta vacía
+/acta-partido/5681641?temporada=22&competicion=26737881&grupo=26737883: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5681641?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+/acta-partido/5703439?temporada=22&competicion=26737890&grupo=26737893: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5703439?temporada=22&competicion=26737890&grupo=26737893: acta vacía
+/acta-partido/5681643?temporada=22&competicion=26737881&grupo=26737883: apiRequestContext.get: Request timed out after 45000ms
+Acta https://www.rffm.es/acta-partido/5681643?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+Se acaba el tiempo; quedan actas sin leer
+Actas leídas: 0
+data.json: 86 partidos (46 en casa) · 4/8 grupos leídos

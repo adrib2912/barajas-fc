@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T10:48:03.751Z",
+ "actualizado": "2026-12-28T11:26:44.376Z",
  "lunes": "2026-12-28",
  "equipos": [
   {
@@ -123,7 +123,7 @@
    "equipo": "C.D. BARAJAS"
   }
  ],
- "leidos": 8,
+ "leidos": 4,
  "partidos": [
   {
    "id": "https://www.rffm.es/acta-partido/5716229?temporada=22&competicion=26797573&grupo=28150806",
@@ -286,26 +286,6 @@
    "jugado": false
   },
   {
-   "id": "https://www.rffm.es/acta-partido/5697490?temporada=22&competicion=26738230&grupo=26738231",
-   "gk": "26738230-26738231",
-   "cat": "Senior",
-   "fem": true,
-   "f7": true,
-   "comp": "PRIMERA FEMENINO SENIOR F-7",
-   "grupo": "Grupo 1",
-   "equipo": "C.D. BARAJAS",
-   "rival": "ESC.FUT. EL OLIVO DE COSLADA",
-   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011108074_olivo.jpg?nova=1",
-   "local": false,
-   "jornada": 11,
-   "fJornada": "2027-01-16",
-   "fecha": "2027-01-16",
-   "hora": null,
-   "campo": "COSLADA - BARRIO DEL PUERTO (HA)",
-   "oficial": false,
-   "jugado": false
-  },
-  {
    "id": "https://www.rffm.es/acta-partido/5681626?temporada=22&competicion=26737881&grupo=26737883",
    "gk": "26737881-26737883",
    "cat": "Juvenil",
@@ -342,6 +322,26 @@
    "fecha": "2027-01-16",
    "hora": null,
    "campo": "ALCALA - LA GARENA (HA)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
+   "id": "https://www.rffm.es/acta-partido/5697490?temporada=22&competicion=26738230&grupo=26738231",
+   "gk": "26738230-26738231",
+   "cat": "Senior",
+   "fem": true,
+   "f7": true,
+   "comp": "PRIMERA FEMENINO SENIOR F-7",
+   "grupo": "Grupo 1",
+   "equipo": "C.D. BARAJAS",
+   "rival": "ESC.FUT. EL OLIVO DE COSLADA",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011108074_olivo.jpg?nova=1",
+   "local": false,
+   "jornada": 11,
+   "fJornada": "2027-01-16",
+   "fecha": "2027-01-16",
+   "hora": null,
+   "campo": "COSLADA - BARRIO DEL PUERTO (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -786,30 +786,6 @@
    "jugado": false
   },
   {
-   "id": "https://www.rffm.es/acta-partido/5697497?temporada=22&competicion=26738230&grupo=26738231",
-   "gk": "26738230-26738231",
-   "cat": "Senior",
-   "fem": true,
-   "f7": true,
-   "comp": "PRIMERA FEMENINO SENIOR F-7",
-   "grupo": "Grupo 1",
-   "equipo": "C.D. BARAJAS",
-   "rival": "C.D. ALGETE",
-   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012176192_Escudo_CD_Algete.png?nova=1",
-   "local": true,
-   "jornada": 12,
-   "fJornada": "2027-01-23",
-   "fecha": "2027-01-23",
-   "hora": null,
-   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
-   "oficial": false,
-   "jugado": true,
-   "res": [
-    5,
-    0
-   ]
-  },
-  {
    "id": "https://www.rffm.es/acta-partido/5681634?temporada=22&competicion=26737881&grupo=26737883",
    "gk": "26737881-26737883",
    "cat": "Juvenil",
@@ -848,6 +824,30 @@
    "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
    "oficial": false,
    "jugado": false
+  },
+  {
+   "id": "https://www.rffm.es/acta-partido/5697497?temporada=22&competicion=26738230&grupo=26738231",
+   "gk": "26738230-26738231",
+   "cat": "Senior",
+   "fem": true,
+   "f7": true,
+   "comp": "PRIMERA FEMENINO SENIOR F-7",
+   "grupo": "Grupo 1",
+   "equipo": "C.D. BARAJAS",
+   "rival": "C.D. ALGETE",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012176192_Escudo_CD_Algete.png?nova=1",
+   "local": true,
+   "jornada": 12,
+   "fJornada": "2027-01-23",
+   "fecha": "2027-01-23",
+   "hora": null,
+   "campo": "NTRA. SRA. DE LA SOLEDAD (H.A.)",
+   "oficial": false,
+   "jugado": true,
+   "res": [
+    5,
+    0
+   ]
   },
   {
    "id": "https://www.rffm.es/acta-partido/5725499?temporada=22&competicion=26737899&grupo=26750861",
@@ -1250,26 +1250,6 @@
    "jugado": false
   },
   {
-   "id": "https://www.rffm.es/acta-partido/5697503?temporada=22&competicion=26738230&grupo=26738231",
-   "gk": "26738230-26738231",
-   "cat": "Senior",
-   "fem": true,
-   "f7": true,
-   "comp": "PRIMERA FEMENINO SENIOR F-7",
-   "grupo": "Grupo 1",
-   "equipo": "C.D. BARAJAS",
-   "rival": "A.D. EL REAL DE MANZANARES",
-   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258327_ESC_A.D._EL_REAL_DE_MANZANARES.png",
-   "local": false,
-   "jornada": 13,
-   "fJornada": "2027-01-30",
-   "fecha": "2027-01-30",
-   "hora": null,
-   "campo": "MANZANARES EL REAL (HA)",
-   "oficial": false,
-   "jugado": false
-  },
-  {
    "id": "https://www.rffm.es/acta-partido/5681641?temporada=22&competicion=26737881&grupo=26737883",
    "gk": "26737881-26737883",
    "cat": "Juvenil",
@@ -1306,6 +1286,26 @@
    "fecha": "2027-01-30",
    "hora": null,
    "campo": "ALCALA - ISIDRO CEDIEL (HA)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
+   "id": "https://www.rffm.es/acta-partido/5697503?temporada=22&competicion=26738230&grupo=26738231",
+   "gk": "26738230-26738231",
+   "cat": "Senior",
+   "fem": true,
+   "f7": true,
+   "comp": "PRIMERA FEMENINO SENIOR F-7",
+   "grupo": "Grupo 1",
+   "equipo": "C.D. BARAJAS",
+   "rival": "A.D. EL REAL DE MANZANARES",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258327_ESC_A.D._EL_REAL_DE_MANZANARES.png",
+   "local": false,
+   "jornada": 13,
+   "fJornada": "2027-01-30",
+   "fecha": "2027-01-30",
+   "hora": null,
+   "campo": "MANZANARES EL REAL (HA)",
    "oficial": false,
    "jugado": false
   },
@@ -1590,26 +1590,6 @@
    "jugado": false
   },
   {
-   "id": "https://www.rffm.es/acta-partido/5697514?temporada=22&competicion=26738230&grupo=26738231",
-   "gk": "26738230-26738231",
-   "cat": "Senior",
-   "fem": true,
-   "f7": true,
-   "comp": "PRIMERA FEMENINO SENIOR F-7",
-   "grupo": "Grupo 1",
-   "equipo": "C.D. BARAJAS",
-   "rival": "A.D. MADRID SUR",
-   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178934_logo_Agrupacion_Deportiva_Madrid_Sur.jpg",
-   "local": false,
-   "jornada": 14,
-   "fJornada": "2027-02-06",
-   "fecha": "2027-02-06",
-   "hora": null,
-   "campo": "JOSE DURAN (HA)",
-   "oficial": false,
-   "jugado": false
-  },
-  {
    "id": "https://www.rffm.es/acta-partido/5681643?temporada=22&competicion=26737881&grupo=26737883",
    "gk": "26737881-26737883",
    "cat": "Juvenil",
@@ -1646,6 +1626,26 @@
    "fecha": "2027-02-06",
    "hora": null,
    "campo": "NTRA. SRA. DE LA TORRE (HA)",
+   "oficial": false,
+   "jugado": false
+  },
+  {
+   "id": "https://www.rffm.es/acta-partido/5697514?temporada=22&competicion=26738230&grupo=26738231",
+   "gk": "26738230-26738231",
+   "cat": "Senior",
+   "fem": true,
+   "f7": true,
+   "comp": "PRIMERA FEMENINO SENIOR F-7",
+   "grupo": "Grupo 1",
+   "equipo": "C.D. BARAJAS",
+   "rival": "A.D. MADRID SUR",
+   "escRival": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178934_logo_Agrupacion_Deportiva_Madrid_Sur.jpg",
+   "local": false,
+   "jornada": 14,
+   "fJornada": "2027-02-06",
+   "fecha": "2027-02-06",
+   "hora": null,
+   "campo": "JOSE DURAN (HA)",
    "oficial": false,
    "jugado": false
   },
