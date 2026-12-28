@@ -1,6 +1,6 @@
 Modo rápido · semana del 2026-12-28 · ventana 2026-12-27 a 2027-02-07
 Grupos a leer: 8
-Calendario SEGUNDA ALEVIN F-7: page.goto: Timeout 90000ms exceeded.
+Calendario SEGUNDA ALEVIN F-7: page.waitForFunction: Timeout 45000ms exceeded.
 Calendario PRIMERA BENJAMÍN F-7: page.waitForFunction: Timeout 45000ms exceeded.
 Calendario PREBENJAMIN F7 INICIACION: page.waitForFunction: Timeout 45000ms exceeded.
 Calendario PRIMERA FEMENINO SENIOR F-7: page.waitForFunction: Timeout 45000ms exceeded.
