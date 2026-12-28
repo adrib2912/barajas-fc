@@ -3,10 +3,14 @@ Grupos a leer: 8
 Calendario SEGUNDA ALEVIN F-7: page.waitForFunction: Timeout 45000ms exceeded.
 Calendario PRIMERA BENJAMÍN F-7: page.waitForFunction: Timeout 45000ms exceeded.
 Calendario PREBENJAMIN F7 INICIACION: page.waitForFunction: Timeout 45000ms exceeded.
-Calendario PRIMERA FEMENINO SENIOR F-7: page.waitForFunction: Timeout 45000ms exceeded.
-Calendario PRIMERA FEMENINO JUVENIL: page.waitForFunction: Timeout 45000ms exceeded.
-Calendario PRIMERA FEMENINO CADETE: page.waitForFunction: Timeout 45000ms exceeded.
-Calendario PREFERENTE FEMENINO INFANTIL F-7: page.waitForFunction: Timeout 45000ms exceeded.
-Calendario PRIMERA FEMENINO ALEVIN F-7: page.waitForFunction: Timeout 45000ms exceeded.
-Actas leídas: 0
-Solo se han leído 0 de 8 grupos; no toco data.json.
+PRIMERA FEMENINO SENIOR F-7 Grupo 1: 26 jornadas, 4 partido(s) nuestros en la ventana
+PRIMERA FEMENINO JUVENIL Grupo 2: 26 jornadas, 4 partido(s) nuestros en la ventana
+PRIMERA FEMENINO CADETE Grupo 3: 22 jornadas, 4 partido(s) nuestros en la ventana
+PREFERENTE FEMENINO INFANTIL F-7 Grupo 4: 13 jornadas, 3 partido(s) nuestros en la ventana
+PRIMERA FEMENINO ALEVIN F-7 Grupo 3 - LICEO EUROPEO - SPARTAC MANOTERAS: 11 jornadas, 3 partido(s) nuestros en la ventana
+/acta-partido/5681641?temporada=22&competicion=26737881&grupo=26737883: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5681641?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+/acta-partido/5681643?temporada=22&competicion=26737881&grupo=26737883: 'game' vacío tras 3 intentos
+Acta https://www.rffm.es/acta-partido/5681643?temporada=22&competicion=26737881&grupo=26737883: acta vacía
+Actas leídas: 13
+data.json: 86 partidos (46 en casa) · 5/8 grupos leídos
