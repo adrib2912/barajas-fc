@@ -1,2 +1,4 @@
 https://www.rffm.es/competicion/calendario?temporada=22&tipojuego=2&competicion=26738141&grupo=26738156
 
+504 Gateway Time-out
+nginx/1.18.0 (Ubuntu)
